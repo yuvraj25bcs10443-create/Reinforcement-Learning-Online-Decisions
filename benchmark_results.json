@@ -1,0 +1,38 @@
+{
+  "stationary_mab_2000_rounds": {
+    "epsilon_greedy": {
+      "total_reward": 927.0,
+      "cumulative_regret": 68.21,
+      "final_quarter_optimal_arm_rate": 0.924
+    },
+    "ucb1": {
+      "total_reward": 895.0,
+      "cumulative_regret": 76.77,
+      "final_quarter_optimal_arm_rate": 0.936
+    },
+    "thompson_sampling": {
+      "total_reward": 945.0,
+      "cumulative_regret": 45.54,
+      "final_quarter_optimal_arm_rate": 0.98
+    },
+    "random_baseline": {
+      "total_reward": 540.0,
+      "cumulative_regret": 410.7,
+      "final_quarter_optimal_arm_rate": 0.2
+    }
+  },
+  "contextual_bandit_2500_rounds": {
+    "rounds": 2500,
+    "linucb": {
+      "ctr": 0.7752,
+      "cumulative_regret": 84.17,
+      "final_quarter_optimal_arm_rate": 0.8096
+    },
+    "context_blind_thompson": {
+      "ctr": 0.5092,
+      "cumulative_regret": 797.73,
+      "final_quarter_optimal_arm_rate": 0.2112
+    },
+    "regret_reduction_vs_context_blind": 0.8945
+  }
+}
